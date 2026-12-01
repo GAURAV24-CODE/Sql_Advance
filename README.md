@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Interview-Preparation-7C3AED?style=for-the-badge" alt="Interview Preparation">
 </p>
 
-**A practical SQL learning repository designed to build strong fundamentals,  
+**A practical SQL learning repository designed to build strong fundamentalsssss
 analytical problem-solving skills, and interview-ready SQL.**
 
 [📚 Roadmap](#-learning-roadmap) •
