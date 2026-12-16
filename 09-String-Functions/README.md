@@ -1,5 +1,5 @@
 <div align="center">
-# 🟣 Day9 — SQL String Functionssssss
+# 🟣 Day9 — SQL String Functions
 
 ### 🔤 UPPER • LOWER • LENGTH • TRIM • SUBSTRING • LEFT • RIGHT • CONCAT • REPLACE • POSITION • STRPOS • SPLIT_PART • CASEs
 
