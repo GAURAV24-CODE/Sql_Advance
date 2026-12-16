@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 SQL Advanced — Interview Mastteryye
+# 🧠 SQL Advanced — Interview Mastterye
 
 ### 🚀 PostgreSQL • Advanced SQL • Data Analytics • Interview Preparation
 
