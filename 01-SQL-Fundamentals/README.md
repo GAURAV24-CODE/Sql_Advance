@@ -1,6 +1,6 @@
 <div align="center">
 
-# 1 — SQL Fundamental
+# 1 — SQL Fundamentalss
 
 ### 🧠 Database Basics • SELECT • DISTINCT • Aliases • Calculated Column • LIMIT 
 
